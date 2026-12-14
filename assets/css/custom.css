@@ -109,6 +109,254 @@
   line-height: 1.4;
 }
 
+.conference-header {
+  background: #202041;
+  color: #fff;
+}
+
+.conference-header-inner {
+  width: min(100% - 3rem, 70rem);
+  margin-inline: auto;
+  padding-block: clamp(2rem, 6vw, 5rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.conference-header a {
+  color: #d5d5ff;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.conference-header h1 {
+  max-width: 23ch;
+  margin-block: 1rem;
+  font-size: clamp(2.5rem, 5vw, 4.75rem);
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+  text-wrap: balance;
+}
+
+.conference-header h1,
+.conference-listing h2 {
+  overflow-wrap: anywhere;
+}
+
+.conference-header p {
+  font-size: 1.2rem;
+}
+
+.conference-header .conference-registration {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: 0.6rem 1rem;
+  background: #e0e1f3;
+  color: #202041;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.conference-header .conference-registration:hover {
+  background: white;
+  text-decoration: underline;
+}
+
+.conference-header img {
+  width: min(38%, 20rem);
+  height: auto;
+}
+
+.conference-column {
+  width: min(100% - 3rem, 47rem);
+  max-width: none;
+  margin: 3rem auto;
+}
+
+.conference-column > figure:first-of-type {
+  max-width: 34rem;
+  margin-inline: auto;
+}
+
+.conference-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(1rem, 4vw, 2.5rem);
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 0.75rem 1rem;
+  background: white;
+}
+
+.conference-logos img {
+  width: min(36vw, 10.5rem);
+  height: auto;
+  min-width: 0;
+  margin: 0;
+}
+
+.conference-logos ~ figure:first-of-type {
+  margin-top: 1.25rem;
+}
+
+.conference-programme {
+  margin-block: 1.5rem 3rem;
+  overflow-x: auto;
+}
+
+.conference-programme table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 2px;
+  font-size: 1rem;
+  line-height: 1.35;
+  text-align: center;
+  color: #202020;
+}
+
+.conference-programme th,
+.conference-programme td {
+  padding: 0.65rem 0.5rem;
+  text-wrap: balance;
+}
+
+.conference-programme th {
+  background: #e0e1f3;
+  font-weight: 650;
+}
+
+.conference-programme th strong {
+  display: block;
+}
+
+.conference-programme th:nth-child(2) {
+  background: #ff98b8;
+}
+
+.conference-programme th:nth-child(3) {
+  background: #ffc322;
+}
+
+.conference-programme th:nth-child(4) {
+  background: #8dd7d2;
+}
+
+.conference-programme th:not(:first-child) {
+  width: 28%;
+}
+
+.conference-programme tbody tr {
+  background: #f2f2f2;
+}
+
+.conference-programme td:has(> em) {
+  background: white;
+}
+
+.conference-programme td em {
+  font-style: normal;
+}
+
+.conference-programme tbody tr:last-child {
+  background: #d0e2f7;
+}
+
+.conference-programme td:first-child {
+  background: #e0e1f3;
+  font-weight: 600;
+}
+
+@media (max-width: 42rem) {
+  .conference-programme table {
+    font-size: 0.875rem;
+  }
+
+  .conference-programme th,
+  .conference-programme td {
+    padding: 0.5rem 0.2rem;
+  }
+
+  .conference-programme th:not(:first-child) {
+    width: 25%;
+  }
+}
+
+.conference-index {
+  width: min(100% - 3rem, 64rem);
+  max-width: none;
+  margin: 3rem auto;
+}
+
+.conference-listing {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding-block: 2rem;
+  border-top: 1px solid var(--tw-prose-hr);
+}
+
+.conference-listing-art {
+  flex: 0 0 38%;
+  padding: clamp(1rem, 2.5vw, 2rem);
+  background: #f2f2fa;
+}
+
+.conference-listing-art img {
+  width: 100%;
+  height: auto;
+  max-height: 16rem;
+  object-fit: contain;
+  margin: 0;
+}
+
+.conference-listing h2 {
+  margin: 0;
+  font-size: clamp(1.65rem, 3.5vw, 2.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.conference-index .conference-listing h2 a {
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.conference-listing h2 a:hover {
+  text-decoration: underline;
+}
+
+.conference-listing p {
+  margin-block: 0.8rem;
+}
+
+@media (max-width: 600px) {
+  .conference-listing {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .conference-listing-art img {
+    max-height: 12rem;
+  }
+
+  .conference-header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .conference-header img {
+    width: 11rem;
+    align-self: flex-end;
+  }
+}
+
 /* Exact light-mode foregrounds and accents where blocks use shaded utilities.
    Keep every override scoped so the existing dark palette remains intact. */
 :root:not(.dark) .prose {

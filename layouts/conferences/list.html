@@ -1,0 +1,21 @@
+{{ define "main" }}
+  <main class="conference-index prose prose-slate dark:prose-invert">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+    {{ range .RegularPages.ByWeight }}
+      <article class="conference-listing">
+        {{ with .Resources.GetMatch "cover.*" }}
+          <div class="conference-listing-art">
+            <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">
+          </div>
+        {{ end }}
+        <div>
+          <h2><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+          {{ with .Params.subtitle }}<p><em>{{ . }}</em></p>{{ end }}
+          {{ with .Params.summary }}<p>{{ . | markdownify }}</p>{{ end }}
+          <a href="{{ .RelPermalink }}" aria-label="Conference details for {{ .LinkTitle }}">Conference details <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    {{ end }}
+  </main>
+{{ end }}

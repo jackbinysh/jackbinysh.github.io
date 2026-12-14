@@ -1,0 +1,31 @@
+{{ define "main" }}
+  <main data-pagefind-body>
+    <header class="conference-header">
+      <div class="conference-header-inner">
+        <div>
+          <a href="{{ .Parent.RelPermalink }}">{{ .Parent.LinkTitle }}</a>
+          <h1 data-pagefind-meta="title">{{ .Title }}</h1>
+          {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+          {{ with .Params.registration_deadline }}
+            <a class="conference-registration" href="#abstracts-and-registration">Register by {{ . }}</a>
+          {{ end }}
+        </div>
+        {{ with .Resources.GetMatch "cover.*" }}
+          <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="">
+        {{ end }}
+      </div>
+    </header>
+    <article class="conference-column prose prose-slate lg:prose-xl dark:prose-invert">
+      {{ with .Params.logos }}
+        <div class="conference-logos">
+          {{ range $logo := . }}
+            {{ with $.Resources.GetMatch $logo.image }}
+              <img src="{{ .RelPermalink }}" alt="{{ $logo.name }}">
+            {{ end }}
+          {{ end }}
+        </div>
+      {{ end }}
+      {{ .Content }}
+    </article>
+  </main>
+{{ end }}

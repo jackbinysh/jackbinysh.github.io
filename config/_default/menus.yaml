@@ -25,7 +25,10 @@ main:
   - name: Publications
     url: /publicationspage/
     weight: 8
+  - name: Conferences
+    url: /conferences/
+    weight: 9
   - name: Contact
     url: /contact/
-    weight: 9
+    weight: 10
   
