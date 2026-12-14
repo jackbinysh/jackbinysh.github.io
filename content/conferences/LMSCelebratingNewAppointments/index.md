@@ -19,7 +19,7 @@ Metamaterials are a rapidly growing area of Advanced Materials in the UK, which 
 
 ## Abstracts and registration
 
-Researchers at all career stages are welcome. Attendance is free, and some travel support is available for PhD students. Please register by **15 January 2027**.
+Researchers at all career stages are welcome. Attendance is free, and some travel support is available for PhD students. [Contact us](#contact-us) if support is required. Please register by **15 January 2027**.
 
 [Sign up for the conference](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=z8oksN7eQUKhXDyX1VPp8ya_e6XrWdBAsq7jkBfmIdlUM0JBQ000T1lLMllWT0FDNFdPM0lGMUJSVC4u).
 
