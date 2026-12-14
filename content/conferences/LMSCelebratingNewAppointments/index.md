@@ -3,7 +3,7 @@ title: Making and Modelling Metamaterials+Machine Learning
 url: /MakingModellingMetamaterials/
 aliases:
   - /conferences/LMSCelebratingNewAppointments/
-summary: We are organizing an exciting 3 day workshop titled “Making and Modelling Metamaterials+Machine Learning” at the University of Birmingham.
+summary: We are organizing an exciting 3 day workshop titled “Making and Modelling Metamaterials+Machine Learning” at the University of Birmingham, supported by three Celebrating New Appointments awards from the LMS.
 subtitle: 23–25 February 2027 · University of Birmingham
 registration_deadline: 15 January 2027
 logos:
@@ -13,7 +13,7 @@ logos:
     name: London Mathematical Society
 ---
 
-We are organizing an exciting 3 day workshop titled “Making and Modelling Metamaterials+Machine Learning” at the University of Birmingham.
+We are organizing an exciting 3 day workshop titled “Making and Modelling Metamaterials+Machine Learning” at the University of Birmingham, supported by three Celebrating New Appointments awards from the LMS.
 
 Metamaterials are a rapidly growing area of Advanced Materials in the UK, which promise new technologies such as flat lenses in optics, perfect sound damping in acoustics, and lightweight shock absorbers in mechanics. The challenge of understanding these materials also offers a rich vein of industrially relevant mathematical problems. This workshop will catalyse the community at Birmingham and beyond working on metamaterials, by connecting mathematicians with modelling expertise to the scientists who make these structures.
 
