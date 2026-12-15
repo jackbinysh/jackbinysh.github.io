@@ -13,6 +13,8 @@ logos:
     name: London Mathematical Society
 ---
 
+![An aerial view of the University of Birmingham campus and its clock tower](University-of-Birmingham-Profile-Picture.webp)
+
 The University of Birmingham will host a three-day workshop made up of three overlapping LMS Celebrating New Appointments conferences.
 
 **23–24 February · Making and Modelling Metamaterials**
@@ -32,8 +34,6 @@ Researchers at all career stages are welcome. Attendance is free, and some trave
 **Poster contributions are welcome.** We particularly encourage PhD students and early-career researchers to present their work. If you’d like to bring a poster, please let us know in the “Other comments” box when you register. You can include a provisional title if you have one. Depending on the number of contributions, we may also organise a dedicated poster and flash talk session.
 
 [Sign up for the conference](https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=z8oksN7eQUKhXDyX1VPp8ya_e6XrWdBAsq7jkBfmIdlUM0JBQ000T1lLMllWT0FDNFdPM0lGMUJSVC4u).
-
-![An aerial view of the University of Birmingham campus and its clock tower](University-of-Birmingham-Profile-Picture.webp)
 
 ## Location and Dates
 
